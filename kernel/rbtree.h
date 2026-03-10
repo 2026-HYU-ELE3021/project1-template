@@ -1,3 +1,6 @@
+#ifndef _RBTREE_H_
+#define _RBTREE_H_
+
 #include "types.h"
 
 typedef enum { RED, BLACK } rb_color;
@@ -20,3 +23,5 @@ void rb_delete(struct rb_tree *tree, struct rb_node *node);
 
 struct rb_node* rb_first(struct rb_node *node);
 struct rb_node* rb_last(struct rb_node *node);
+
+#endif
