@@ -8,6 +8,8 @@ struct spinlock;
 struct sleeplock;
 struct stat;
 struct superblock;
+struct rb_node;
+struct rb_tree;
 
 // bio.c
 void            binit(void);
@@ -180,6 +182,12 @@ void            plic_complete(int);
 void            virtio_disk_init(void);
 void            virtio_disk_rw(struct buf *, int);
 void            virtio_disk_intr(void);
+
+// rbtree.h
+void rb_insert(struct rb_tree *tree, struct rb_node *node);
+void rb_delete(struct rb_tree *tree, struct rb_node *node);
+struct rb_node* rb_first(struct rb_node *node);
+struct rb_node* rb_last(struct rb_node *node);
 
 // number of elements in fixed-size array
 #define NELEM(x) (sizeof(x)/sizeof((x)[0]))
