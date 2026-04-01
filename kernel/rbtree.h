@@ -21,7 +21,7 @@ struct rb_tree {
 void rb_insert(struct rb_tree *tree, struct rb_node *node);
 void rb_delete(struct rb_tree *tree, struct rb_node *node);
 
-struct rb_node* rb_first(struct rb_node *node);
-struct rb_node* rb_last(struct rb_node *node);
+struct rb_node* rb_first(struct rb_node *node); // minimum
+struct rb_node* rb_last(struct rb_node *node); // maximum
 
 #endif
